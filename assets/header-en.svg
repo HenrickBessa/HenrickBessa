@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+<title id="t">Henrick Bessa</title>
+<desc id="d">Full stack developer and founder of AplicarOn. TypeScript, React, Next.js, PostgreSQL, Supabase, Python and FastAPI.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0B1A2E"/>
+    <stop offset="1" stop-color="#0D2542"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.78" cy="0.5" r="0.36">
+    <stop offset="0" stop-color="#2E9BFF" stop-opacity="0.40"/>
+    <stop offset="1" stop-color="#2E9BFF" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#7CC6FF"/>
+    <stop offset="1" stop-color="#1F8BFF"/>
+  </linearGradient>
+  <clipPath id="r"><rect width="1200" height="320" rx="20"/></clipPath>
+</defs>
+<style>
+  .flow { stroke-dasharray: 22 300; animation: flow 5s linear infinite; }
+  .f2 { animation-delay: 1.2s; }
+  .f3 { animation-delay: 2.4s; }
+  .f4 { animation-delay: 3.6s; }
+  .pulse { animation: pulse 2.6s ease-in-out infinite; }
+  .p { opacity: 0; animation: cycle 16s infinite; }
+  .p1 { opacity: 1; }
+  .p2 { animation-delay: 4s; }
+  .p3 { animation-delay: 8s; }
+  .p4 { animation-delay: 12s; }
+  @keyframes cycle { 0% { opacity: 0; } 3% { opacity: 1; } 22% { opacity: 1; } 25% { opacity: 0; } 100% { opacity: 0; } }
+  @keyframes flow { to { stroke-dashoffset: -322; } }
+  @keyframes pulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) {
+    .p, .flow, .pulse { animation: none; }
+    .flow { opacity: 0; }
+  }
+</style>
+<g clip-path="url(#r)">
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#6C93C4" opacity="0.20">
+    <text x="1010" y="292">select servico, count(*)</text>
+    <text x="1010" y="310">  from projetos group by servico;</text>
+    <text x="470" y="40">export default function Site() {</text>
+    <text x="470" y="60">  return &lt;Resultado rapido seguro /&gt;;</text>
+  </g>
+  <rect width="1200" height="320" fill="url(#glow)"/>
+  <g fill="none" stroke="#1C4F8A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1010 132 H1066 L1094 104 H1200"/>
+    <path d="M1016 160 H1200"/>
+    <path d="M1010 188 H1060 L1090 218 H1200"/>
+    <path d="M982 222 L1014 254 H1130 L1150 274 H1200"/>
+    <path d="M850 132 H806 L786 112 H762"/>
+    <path d="M850 190 H800 L780 210 H762"/>
+    <path d="M930 62 V34 H990"/>
+    <path d="M930 258 V288 H868"/>
+  </g>
+  <g fill="none" stroke="#5CB8FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path class="flow" d="M1010 132 H1066 L1094 104 H1200"/>
+    <path class="flow f2" d="M1016 160 H1200"/>
+    <path class="flow f3" d="M1010 188 H1060 L1090 218 H1200"/>
+    <path class="flow f4" d="M982 222 L1014 254 H1130 L1150 274 H1200"/>
+    <path class="flow f3" d="M850 132 H806 L786 112 H762"/>
+    <path class="flow f2" d="M850 190 H800 L780 210 H762"/>
+  </g>
+  <g fill="#0B1A2E" stroke="#5CB8FF" stroke-width="2.5">
+    <circle cx="762" cy="112" r="5"/>
+    <circle cx="762" cy="210" r="5"/>
+    <circle cx="990" cy="34" r="5"/>
+    <circle cx="868" cy="288" r="5"/>
+  </g>
+  <circle cx="930" cy="160" r="96" fill="#0B1A2E" opacity="0.55"/>
+  <g class="pulse" fill="none" stroke="url(#acc)" stroke-width="13" stroke-linecap="round">
+    <path d="M965.6 109.2 A62 62 0 1 1 894.4 109.2"/>
+    <path d="M930 84 V150"/>
+  </g>
+  <text x="72" y="96" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="3" fill="#4FB2FF">FULL STACK DEVELOPER</text>
+  <text x="70" y="166" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="800" fill="#F2F6FC">Henrick Bessa</text>
+  <text x="72" y="206" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="500" fill="#B9C9DE">Founder of AplicarOn · Joinville, Brazil</text>
+  <rect x="62" y="236" width="656" height="46" rx="10" fill="#0F2B4D" stroke="#1D4B80" stroke-width="1.5"/>
+  <text x="80" y="266" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" fill="#4FB2FF">&gt;</text>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="21" fill="#A9D6FF">
+    <text class="p p1" x="104" y="266">TypeScript · React · Next.js</text>
+    <text class="p p2" x="104" y="266">PostgreSQL · Supabase · RLS tested with pgTAP</text>
+    <text class="p p3" x="104" y="266">Python · FastAPI · Node.js</text>
+    <text class="p p4" x="104" y="266">AI in the workflow, with human review</text>
+  </g>
+</g>
+</svg>
