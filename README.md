@@ -1,14 +1,12 @@
 <div align="center">
 
-# Henrick Bessa
+<img src="assets/header.svg" width="100%" alt="Henrick Bessa: desenvolvedor full stack e fundador da AplicarOn. TypeScript, React, Next.js, PostgreSQL, Supabase, Python e FastAPI.">
 
-**Desenvolvedor Full Stack · Fundador da [AplicarOn](https://www.aplicaron.com.br)**
+**Português** · [English](README.en.md)
 
-Sites, sistemas e automação com IA para empresas. Joinville/SC, Brasil.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-henrick--bessa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/henrick-bessa-16788a153/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-henrick--bessa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/henrick-bessa-16788a153/)
 [![Site da AplicarOn](https://img.shields.io/badge/AplicarOn-aplicaron.com.br-0B1A2E?style=for-the-badge)](https://www.aplicaron.com.br)
-[![AplicarOn no LinkedIn](https://img.shields.io/badge/AplicarOn_no_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/aplicaron)
+[![AplicarOn no LinkedIn](https://img.shields.io/badge/AplicarOn_no_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/company/aplicaron)
 
 </div>
 
@@ -47,6 +45,123 @@ Aberto a vagas full stack ou front-end: presenciais ou híbridas em Joinville/SC
 
 **IA no fluxo de desenvolvimento:** Claude Code e GitHub Copilot, com revisão humana antes de cada mudança ir ao ar.
 
+## Projetos
+
+Clique na imagem para abrir o case. As demonstrações usam telas reais com dados fictícios.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.aplicaron.com.br/clientes/agi"><img src="assets/projeto-agi.webp" width="100%" alt="Tela inicial do site da AGI Incorporações"></a>
+      <br>
+      <b>AGI Incorporações</b>
+      <br>
+      Site da incorporadora, experiência interativa do San Remo e painel de leads.
+      <br>
+      <sub>Next.js · TypeScript · Tailwind CSS · Supabase</sub>
+      <br>
+      <a href="https://www.aplicaron.com.br/clientes/agi">Ver o case</a> · <a href="https://henrickbessa.github.io/agi-incorporacoes-apresentacao/">Demonstração ao vivo</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.aplicaron.com.br/clientes/emer"><img src="assets/projeto-emer.webp" width="100%" alt="Tela de atendimento da Emer, com videochamada e prontuário"></a>
+      <br>
+      <b>Emer</b>
+      <br>
+      Plataforma web de teleconsulta: vídeo no navegador, agendamento e prontuário eletrônico.
+      <br>
+      <sub>Next.js · TypeScript · FastAPI · PostgreSQL</sub>
+      <br>
+      <a href="https://www.aplicaron.com.br/clientes/emer">Ver o case</a> · <a href="https://henrickbessa.github.io/emer-apresentacao/">Demonstração ao vivo</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.aplicaron.com.br/clientes/kavana"><img src="assets/projeto-kavana.webp" width="100%" alt="Agenda do sistema da Clínica Kavaná"></a>
+      <br>
+      <b>Clínica Kavaná</b>
+      <br>
+      Site e sistema da clínica: agenda, prontuário eletrônico e área do paciente.
+      <br>
+      <sub>Next.js · TypeScript · FastAPI · PostgreSQL</sub>
+      <br>
+      <a href="https://www.aplicaron.com.br/clientes/kavana">Ver o case</a> · <a href="https://henrickbessa.github.io/kavana-apresentacao/">Demonstração ao vivo</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.aplicaron.com.br/clientes/bazar-bike-motos"><img src="assets/projeto-bazar-bike-motos.webp" width="100%" alt="Catálogo de produtos do site da Bazar Bike Motos"></a>
+      <br>
+      <b>Bazar Bike Motos</b>
+      <br>
+      Catálogo com preço, pedido pelo WhatsApp e painel da loja.
+      <br>
+      <sub>Next.js · TypeScript · Tailwind CSS · Supabase</sub>
+      <br>
+      <a href="https://www.aplicaron.com.br/clientes/bazar-bike-motos">Ver o case</a> · <a href="https://bazarbikemotos.com.br/">Site no ar</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.aplicaron.com.br/clientes/atacado-das-cestas"><img src="assets/projeto-atacado-das-cestas.webp" width="100%" alt="Tela inicial do site do Atacado das Cestas"></a>
+      <br>
+      <b>Atacado das Cestas</b>
+      <br>
+      Site e catálogo com pedido de orçamento para vendas a empresas.
+      <br>
+      <sub>React · Vite · JavaScript</sub>
+      <br>
+      <a href="https://www.aplicaron.com.br/clientes/atacado-das-cestas">Ver o case</a> · <a href="https://armazemnet.com.br/">Site no ar</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.aplicaron.com.br"><img src="assets/projeto-aplicaron.webp" width="100%" alt="Tela inicial do site da AplicarOn"></a>
+      <br>
+      <b>AplicarOn</b>
+      <br>
+      Site da empresa com captação de leads e painel administrativo com MFA.
+      <br>
+      <sub>Next.js · TypeScript · Supabase · pgTAP · Playwright</sub>
+      <br>
+      <a href="https://www.aplicaron.com.br">Site no ar</a>
+    </td>
+  </tr>
+</table>
+
+Outros projetos: site do Studio Dental Bessa e site de atendimento da Clínica Delfos.
+
+> O código dos clientes fica em repositórios privados. Posso mostrar em chamada, com o projeto rodando.
+
+## Produtos da AplicarOn
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://www.aplicaron.com.br/produtos/agenda-cobranca"><img src="assets/produto-agenda-cobranca.webp" width="100%" alt="Página do produto Agenda + Cobrança"></a>
+      <br>
+      <b>Agenda + Cobrança</b> · <sub>Disponível</sub>
+      <br>
+      Agenda online, lembrete no WhatsApp e cobrança automática de atrasados.
+      <br>
+      <a href="https://www.aplicaron.com.br/produtos/agenda-cobranca">Página do produto</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://henrickbessa.github.io/aplicarsaude-landing/"><img src="assets/produto-aplicarsaude.webp" width="100%" alt="Três telas do app AplicarSaúde no celular"></a>
+      <br>
+      <b>AplicarSaúde</b> · <sub>Em piloto</sub>
+      <br>
+      App para o idoso registrar glicemia e pressão com uma foto do aparelho, com painel para a família.
+      <br>
+      <a href="https://www.aplicaron.com.br/produtos/aplicarsaude">Página do produto</a> · <a href="https://henrickbessa.github.io/aplicarsaude-landing/">Demonstração ao vivo</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://henrickbessa.github.io/aplicaragro-apresentacao/"><img src="assets/produto-aplicaragro.webp" width="100%" alt="Três telas do app AplicarAgro no celular"></a>
+      <br>
+      <b>AplicarAgro</b> · <sub>Em piloto</sub>
+      <br>
+      Controle de rebanho a pasto: lotes, pesagem e custo por arroba, mesmo sem sinal no campo.
+      <br>
+      <a href="https://www.aplicaron.com.br/produtos/aplicaragro">Página do produto</a> · <a href="https://henrickbessa.github.io/aplicaragro-apresentacao/">Demonstração ao vivo</a>
+    </td>
+  </tr>
+</table>
+
 ## Como eu trabalho
 
 Exemplos do site da AplicarOn, que está no ar:
@@ -58,9 +173,9 @@ Exemplos do site da AplicarOn, que está no ar:
 - **Cobrança:** eventos de webhook do Asaas gravados de forma idempotente, porque o mesmo evento pode chegar mais de uma vez.
 - **CI com scan de segredos:** o build falha se uma chave secreta aparecer no repositório.
 
-## AplicarOn
-
-### Serviços
+<details>
+<summary><b>Serviços da AplicarOn</b> (clique para abrir)</summary>
+<br>
 
 | Serviço | O que entrega |
 | --- | --- |
@@ -69,38 +184,7 @@ Exemplos do site da AplicarOn, que está no ar:
 | [Aplicativos](https://www.aplicaron.com.br/servicos/aplicativos) | Aplicativos para Android e iOS, do protótipo à publicação nas lojas |
 | [Automação com IA](https://www.aplicaron.com.br/servicos/automacao-ia) | Chatbot de WhatsApp com IA, triagem de documentos e integração entre sistemas |
 
-### Produtos
-
-| Produto | O que é | Situação |
-| --- | --- | --- |
-| [Agenda + Cobrança](https://www.aplicaron.com.br/produtos/agenda-cobranca) | Agenda online, lembrete no WhatsApp e cobrança automática de atrasados | Disponível |
-| [AplicarSaúde](https://www.aplicaron.com.br/produtos/aplicarsaude) | App para o idoso registrar glicemia e pressão com uma foto do aparelho, com painel para a família | Em piloto |
-| [AplicarAgro](https://www.aplicaron.com.br/produtos/aplicaragro) | Controle de rebanho a pasto: lotes, pesagem e custo por arroba, mesmo sem sinal no campo | Em piloto |
-
-### Projetos
-
-| Projeto | O que foi feito | Stack |
-| --- | --- | --- |
-| [AGI Incorporações](https://www.aplicaron.com.br/clientes/agi) | Site da incorporadora, experiência interativa do San Remo e painel de leads | Next.js · TypeScript · Tailwind CSS · Supabase |
-| [Bazar Bike Motos](https://www.aplicaron.com.br/clientes/bazar-bike-motos) | Catálogo com preço, pedido pelo WhatsApp e painel da loja | Next.js · TypeScript · Tailwind CSS · Supabase |
-| [Emer](https://www.aplicaron.com.br/clientes/emer) | Plataforma web de teleconsulta: vídeo no navegador, agendamento e prontuário eletrônico | Next.js · TypeScript · FastAPI · PostgreSQL |
-| [Clínica Kavaná](https://www.aplicaron.com.br/clientes/kavana) | Site e sistema da clínica: agenda, prontuário eletrônico e área do paciente | Next.js · TypeScript · FastAPI · PostgreSQL |
-| [Atacado das Cestas](https://www.aplicaron.com.br/clientes/atacado-das-cestas) | Site e catálogo com pedido de orçamento para vendas a empresas | React · Vite · JavaScript |
-| [AplicarOn](https://www.aplicaron.com.br) | Site da empresa com captação de leads e painel administrativo com MFA | Next.js · TypeScript · Supabase · pgTAP · Playwright |
-
-Outros projetos: site do Studio Dental Bessa e site de atendimento da Clínica Delfos.
-
-### Demonstrações públicas
-
-Telas reais com dados fictícios, em repositórios abertos:
-
-- [AplicarSaúde](https://github.com/HenrickBessa/aplicarsaude-landing)
-- [AplicarAgro](https://github.com/HenrickBessa/aplicaragro-apresentacao)
-- [AGI Incorporações](https://github.com/HenrickBessa/agi-incorporacoes-apresentacao)
-- [Clínica Kavaná](https://github.com/HenrickBessa/kavana-apresentacao)
-- [Emer](https://github.com/HenrickBessa/emer-apresentacao)
-
-> O código dos clientes fica em repositórios privados. Posso mostrar em chamada, com o projeto rodando.
+</details>
 
 <div align="center">
 
