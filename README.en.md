@@ -120,14 +120,14 @@ Click an image to open the case study. The demos use real screens with fictional
       <br>
       <sub>Next.js · TypeScript · Supabase · pgTAP · Playwright</sub>
       <br>
-      <a href="https://www.aplicaron.com.br">Live site</a>
+      <a href="https://www.aplicaron.com.br">Live site</a> · <a href="https://github.com/HenrickBessa/aplicaron-site">Source code</a>
     </td>
   </tr>
 </table>
 
 Other projects: the Studio Dental Bessa website and the Clínica Delfos patient-care website.
 
-> Client code lives in private repositories. I can show it running on a call.
+> The AplicarOn website code is public: [HenrickBessa/aplicaron-site](https://github.com/HenrickBessa/aplicaron-site). Client code lives in private repositories; I can show it running on a call.
 
 ## AplicarOn products
 

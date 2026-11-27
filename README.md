@@ -120,14 +120,14 @@ Clique na imagem para abrir o case. As demonstrações usam telas reais com dado
       <br>
       <sub>Next.js · TypeScript · Supabase · pgTAP · Playwright</sub>
       <br>
-      <a href="https://www.aplicaron.com.br">Site no ar</a>
+      <a href="https://www.aplicaron.com.br">Site no ar</a> · <a href="https://github.com/HenrickBessa/aplicaron-site">Ver o código</a>
     </td>
   </tr>
 </table>
 
 Outros projetos: site do Studio Dental Bessa e site de atendimento da Clínica Delfos.
 
-> O código dos clientes fica em repositórios privados. Posso mostrar em chamada, com o projeto rodando.
+> O código do site da AplicarOn é público: [HenrickBessa/aplicaron-site](https://github.com/HenrickBessa/aplicaron-site). O dos clientes fica em repositórios privados; posso mostrar em chamada, com o projeto rodando.
 
 ## Produtos da AplicarOn
 
