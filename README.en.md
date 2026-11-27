@@ -4,6 +4,7 @@
 
 [Português](README.md) · **English**
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-1F8BFF?style=for-the-badge)](https://www.aplicaron.com.br/henrick)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-henrick--bessa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/henrick-bessa-16788a153/)
 [![AplicarOn website](https://img.shields.io/badge/AplicarOn-aplicaron.com.br-0B1A2E?style=for-the-badge)](https://www.aplicaron.com.br)
 [![AplicarOn on LinkedIn](https://img.shields.io/badge/AplicarOn_on_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/company/aplicaron)
